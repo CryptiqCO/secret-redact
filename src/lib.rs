@@ -17,3 +17,8 @@ pub fn redact_text(input: &str) -> String {
         .replace_all(input, "${key}=<redacted>")
         .to_string()
 }
+
+/// Convenience helper for line iterators (streaming logs).
+pub fn redact_lines<'a>(lines: impl Iterator<Item = &'a str>) -> Vec<String> {
+    lines.map(redact_text).collect()
+}
