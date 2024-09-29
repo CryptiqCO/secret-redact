@@ -7,4 +7,4 @@ description = "Line-wise scrubbing for obvious uppercase KEY=value secrets."
 readme = "README.md"
 
 [dependencies]
-regex = "1"
+regex = "1.10"
