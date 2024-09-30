@@ -28,3 +28,6 @@ cargo test
 ```
 
 CI runs `cargo test` on pushes and pull requests against `main`.
+## Streaming
+
+For iterators of log lines, `redact_lines` applies the same rules without manual buffering.
